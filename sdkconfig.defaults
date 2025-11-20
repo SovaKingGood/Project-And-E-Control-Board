@@ -1,0 +1,9 @@
+# Minimal ESP32-S3 PSRAM test configuration
+CONFIG_IDF_TARGET="esp32s3"
+
+
+# Basic serial console
+CONFIG_ESP_CONSOLE_UART_BAUDRATE=115200
+
+# Let menuconfig handle all PSRAM and flash mode settings
+# No hardcoded flash/PSRAM configs that could conflict
